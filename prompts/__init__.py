@@ -1,0 +1,1 @@
+"""Promptmallar för AI-analys."""
